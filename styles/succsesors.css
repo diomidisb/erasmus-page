@@ -1,0 +1,127 @@
+/* Reset βασικών ρυθμίσεων */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Βασικό στυλ σώματος */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f7f9fc;
+  color: #333;
+  width: 100vw;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Κεντρικός τίτλος */
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  font-weight: 700;
+  padding: 20px 0;
+  background: #eaeff5;
+  margin-bottom: 20px;
+}
+
+/* Στυλ πίνακα */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+/* Κεφαλίδα πίνακα */
+thead tr {
+  background-color: #2980b9;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+}
+
+thead th {
+  padding: 14px 12px;
+}
+
+/* Σειρές σώματος */
+tbody tr {
+  border-bottom: 1px solid #ecf0f1;
+  transition: background-color 0.3s ease;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f4f7fa;
+}
+
+tbody tr:hover {
+  background-color: #dbe9fb;
+}
+
+tbody td {
+  padding: 12px 15px;
+  font-size: 0.95rem;
+  color: #34495e;
+}
+
+tbody tr td[colspan] {
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+  color: #7f8c8d;
+}
+
+/* Φόρμες και input */
+input[type="text"], select {
+  padding: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Κουμπιά */
+button {
+  padding: 8px 16px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+button[style*="red"] {
+  background-color: #e74c3c;
+}
+
+button[style*="red"]:hover {
+  background-color: #c0392b;
+}
+
+/* Μηνύματα */
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+.success {
+  color: green;
+  margin-top: 10px;
+}
+
+/* Responsive για μικρές οθόνες */
+@media (max-width: 720px) {
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
